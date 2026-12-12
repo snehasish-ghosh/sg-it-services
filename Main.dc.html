@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SG IT Services</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0852D1;text-decoration:none}
+a:hover{color:#0A1530}
+a:focus-visible{outline:3px solid #00A8FF;outline-offset:3px;border-radius:4px}
+.btn:hover{background:#0852D1;color:#FFFFFF}
+.btn-ghost:hover{border-color:#0A66FF;color:#0852D1}
+</style>
+</helmet>
+
+<div style="font-family:'Inter',system-ui,sans-serif;color:#0A1530;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <!-- WORK IN PROGRESS BAR -->
+  <div style="background:#0A1530">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:10px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;text-align:center">
+      <span style="background:#FACC15;color:#0A1530;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px">Work in progress</span>
+      <span style="font-size:14px;color:#E3ECFB">Our new website is being built. More details will be added soon.</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header style="background:#FFFFFF;border-bottom:1px solid #DCE5F2">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:12px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px">
+      <a href="#top" style="display:flex;align-items:center">
+        <img src="./assets/9bd6f946926d282d6954969364a0bf45.png" alt="SG IT Services" style="height:72px;width:auto;display:block">
+      </a>
+      <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:500">
+        <a href="#services" style="color:#0A1530;padding:10px 0">Services</a>
+        <a href="#process" style="color:#0A1530;padding:10px 0">How we work</a>
+        <a href="#offices" style="color:#0A1530;padding:10px 0">Offices</a>
+        <a class="btn" href="#contact" style="background:#0A66FF;color:#FFFFFF;padding:12px 22px;border-radius:10px;font-weight:600">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" style="background:linear-gradient(180deg,#D3E6FF 0%,#EEF5FF 100%);position:relative;overflow:hidden">
+    <svg aria-hidden="true" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none">
+      <defs>
+        <symbol id="cld" viewBox="0 0 240 100">
+          <rect x="0" y="50" width="240" height="50" rx="25" fill="#FFFFFF"></rect>
+          <circle cx="70" cy="56" r="40" fill="#FFFFFF"></circle>
+          <circle cx="130" cy="42" r="50" fill="#FFFFFF"></circle>
+          <circle cx="192" cy="60" r="34" fill="#FFFFFF"></circle>
+        </symbol>
+      </defs>
+      <use href="#cld" x="40" y="40" width="260" height="108" opacity="0.95"></use>
+      <use href="#cld" x="1060" y="24" width="340" height="142" opacity="0.9"></use>
+      <use href="#cld" x="600" y="16" width="150" height="63" opacity="0.7"></use>
+      <use href="#cld" x="-60" y="360" width="320" height="133" opacity="0.6"></use>
+      <use href="#cld" x="1130" y="330" width="260" height="108" opacity="0.65"></use>
+      <use href="#cld" x="760" y="470" width="200" height="83" opacity="0.5"></use>
+    </svg>
+    <svg aria-hidden="true" viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute;left:0;bottom:0;width:100%;height:120px;pointer-events:none">
+      <defs>
+        <linearGradient id="swA" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#0A3FD1"></stop>
+          <stop offset="1" stop-color="#00A8FF"></stop>
+        </linearGradient>
+      </defs>
+      <path d="M-20 112 C 380 46 1020 40 1460 104" fill="none" stroke="url(#swA)" stroke-width="3" stroke-linecap="round"></path>
+      <path d="M330 116 C 640 78 1000 74 1460 112" fill="none" stroke="url(#swA)" stroke-width="2" stroke-linecap="round" opacity="0.55"></path>
+    </svg>
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:72px 32px 104px;display:flex;flex-wrap:wrap;align-items:center;gap:56px;position:relative">
+      <div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
+        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0852D1">Cloud services &amp; website development</p>
+        <h1 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:60px;line-height:1.05;letter-spacing:-0.025em;font-weight:700;color:#0A1530;text-wrap:balance">Cloud and websites that keep your business moving.</h1>
+        <p style="margin:0;font-size:18px;line-height:1.6;color:#4A5878;max-width:540px">SG IT Services builds fast, dependable websites and runs the cloud behind them. Our team works from Baripada, Odisha and Noida, Delhi NCR.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a class="btn" href="#contact" style="background:#0A66FF;color:#FFFFFF;padding:15px 28px;border-radius:10px;font-size:16px;font-weight:600">Talk to us</a>
+          <a class="btn-ghost" href="#services" style="background:#FFFFFF;color:#0A1530;padding:13px 26px;border-radius:10px;border:2px solid #DCE5F2;font-size:16px;font-weight:600">See our services</a>
+        </div>
+      </div>
+
+      <div style="flex:1 1 420px;min-width:0;max-width:560px;position:relative;height:440px">
+        <!-- browser window -->
+        <div style="position:absolute;top:0;right:0;width:90%;height:340px;background:#FFFFFF;border:1px solid #DCE5F2;border-radius:16px;box-shadow:0 24px 48px rgba(10,21,48,0.12);overflow:hidden">
+          <div style="height:44px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;gap:8px;background:#F3F7FD;border-bottom:1px solid #DCE5F2">
+            <span style="width:10px;height:10px;border-radius:50%;background:#C5D2E8"></span>
+            <span style="width:10px;height:10px;border-radius:50%;background:#C5D2E8"></span>
+            <span style="width:10px;height:10px;border-radius:50%;background:#C5D2E8"></span>
+            <span style="margin-left:12px;flex:1;max-width:220px;height:20px;border-radius:10px;background:#FFFFFF;border:1px solid #DCE5F2"></span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:16px">
+            <div style="height:120px;border-radius:12px;background:linear-gradient(135deg,#0A3FD1,#00A8FF);padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;justify-content:center">
+              <span style="display:block;width:55%;height:14px;border-radius:7px;background:rgba(255,255,255,0.9)"></span>
+              <span style="display:block;width:38%;height:10px;border-radius:5px;background:rgba(255,255,255,0.55)"></span>
+            </div>
+            <div style="display:flex;gap:12px">
+              <span style="flex:1;height:96px;border-radius:10px;background:#F3F7FD;border:1px solid #DCE5F2"></span>
+              <span style="flex:1;height:96px;border-radius:10px;background:#F3F7FD;border:1px solid #DCE5F2"></span>
+              <span style="flex:1;height:96px;border-radius:10px;background:#F3F7FD;border:1px solid #DCE5F2"></span>
+            </div>
+          </div>
+        </div>
+        <!-- cloud status card -->
+        <div style="position:absolute;left:0;bottom:0;width:62%;max-width:300px;box-sizing:border-box;background:#0A1530;border-radius:16px;padding:20px;box-shadow:0 20px 40px rgba(10,21,48,0.28);display:flex;flex-direction:column;gap:12px">
+          <p style="margin:0;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#7DD3FC">Your cloud</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:#FFFFFF">
+            <span>Hosting</span>
+            <span style="display:flex;align-items:center;gap:8px;color:#86EFAC"><span style="width:8px;height:8px;border-radius:50%;background:#4ADE80"></span>Running</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:#FFFFFF">
+            <span>Backups</span>
+            <span style="display:flex;align-items:center;gap:8px;color:#86EFAC"><span style="width:8px;height:8px;border-radius:50%;background:#4ADE80"></span>Up to date</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:#FFFFFF">
+            <span>Monitoring</span>
+            <span style="display:flex;align-items:center;gap:8px;color:#86EFAC"><span style="width:8px;height:8px;border-radius:50%;background:#4ADE80"></span>Active</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background:#F3F7FD">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:88px 32px;display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0852D1">Services</p>
+        <h2 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:44px;line-height:1.1;letter-spacing:-0.02em;font-weight:700;color:#0A1530;text-wrap:balance">Websites, and the cloud they run on.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.6;color:#4A5878">Most businesses need both. We handle them together, so nothing falls between two vendors.</p>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
+        <!-- Cloud -->
+        <div style="flex:1 1 480px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #DCE5F2;border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;align-items:center;gap:16px">
+            <span style="width:52px;height:52px;border-radius:12px;background:#0A1530;display:flex;align-items:center;justify-content:center">
+              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9.5a4.25 4.25 0 0 1-.25 8.5H7z"></path></svg>
+            </span>
+            <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:28px;line-height:1.2;font-weight:700;color:#0A1530">Cloud services</h3>
+          </div>
+          <div style="display:flex;flex-direction:column">
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Cloud setup and migration</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Move your website, apps and files to a major cloud platform, with a planned cut-over and no lost data.</p>
+            </div>
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Managed hosting and monitoring</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Servers kept patched, watched and fast, so you hear about a problem before your customers do.</p>
+            </div>
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Backup and disaster recovery</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Scheduled backups and a tested restore plan for the day something goes wrong.</p>
+            </div>
+            <div style="padding:16px 0 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Security and cost review</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">We check access, firewalls and billing, then trim whatever you are paying for and not using.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web -->
+        <div style="flex:1 1 480px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #DCE5F2;border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;align-items:center;gap:16px">
+            <span style="width:52px;height:52px;border-radius:12px;background:#0A66FF;display:flex;align-items:center;justify-content:center">
+              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg>
+            </span>
+            <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:28px;line-height:1.2;font-weight:700;color:#0A1530">Website development</h3>
+          </div>
+          <div style="display:flex;flex-direction:column">
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Business websites</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Clear, fast, mobile-friendly sites that explain what you do and bring in enquiries.</p>
+            </div>
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Online stores</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Product catalogues, payments and order management, set up so you can start selling online.</p>
+            </div>
+            <div style="padding:16px 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Custom web applications</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Dashboards, portals and internal tools built around the way your team actually works.</p>
+            </div>
+            <div style="padding:16px 0 0;border-top:1px solid #DCE5F2">
+              <h4 style="margin:0 0 4px;font-size:17px;font-weight:600;color:#0A1530">Maintenance and support</h4>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:#4A5878">Updates, fixes and changes after launch, so your site never goes stale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" style="background:#FFFFFF">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:88px 32px;display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0852D1">How we work</p>
+        <h2 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:44px;line-height:1.1;letter-spacing:-0.02em;font-weight:700;color:#0A1530;text-wrap:balance">How a project runs.</h2>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:32px">
+        <div style="flex:1 1 220px;min-width:0;border-top:2px solid #0A66FF;padding-top:20px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif;font-size:15px;font-weight:700;color:#0852D1">Step 1</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#0A1530">Discuss</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">We listen to your goals, budget and timeline, and tell you plainly what is realistic.</p>
+        </div>
+        <div style="flex:1 1 220px;min-width:0;border-top:2px solid #0A66FF;padding-top:20px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif;font-size:15px;font-weight:700;color:#0852D1">Step 2</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#0A1530">Plan and quote</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">You receive the scope, the price and the schedule in writing before any work starts.</p>
+        </div>
+        <div style="flex:1 1 220px;min-width:0;border-top:2px solid #0A66FF;padding-top:20px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif;font-size:15px;font-weight:700;color:#0852D1">Step 3</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#0A1530">Build and test</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">We build in stages and show you progress along the way, so there are no surprises at the end.</p>
+        </div>
+        <div style="flex:1 1 220px;min-width:0;border-top:2px solid #0A66FF;padding-top:20px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif;font-size:15px;font-weight:700;color:#0852D1">Step 4</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#0A1530">Launch and support</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">We go live, walk your team through it, and stay available for changes and fixes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICES -->
+  <section id="offices" style="background:#F3F7FD">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:88px 32px;display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0852D1">Offices</p>
+        <h2 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:44px;line-height:1.1;letter-spacing:-0.02em;font-weight:700;color:#0A1530;text-wrap:balance">Two offices, one team.</h2>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:24px">
+        <div style="flex:1 1 360px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #DCE5F2;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#0852D1">Main office</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:28px;line-height:1.2;font-weight:700;color:#0A1530">Baripada, Odisha</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">Mayurbhanj district, Odisha</p>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#0A1530">[YOUR FULL ADDRESS IN BARIPADA]</p>
+        </div>
+        <div style="flex:1 1 360px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid #DCE5F2;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#0852D1">Branch office</span>
+          <h3 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:28px;line-height:1.2;font-weight:700;color:#0A1530">Noida, Delhi NCR</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#4A5878">Uttar Pradesh</p>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#0A1530">[YOUR FULL ADDRESS IN NOIDA]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:#0A1530;position:relative;overflow:hidden">
+    <svg aria-hidden="true" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none">
+      <defs>
+        <symbol id="cld2" viewBox="0 0 240 100">
+          <rect x="0" y="50" width="240" height="50" rx="25" fill="#FFFFFF"></rect>
+          <circle cx="70" cy="56" r="40" fill="#FFFFFF"></circle>
+          <circle cx="130" cy="42" r="50" fill="#FFFFFF"></circle>
+          <circle cx="192" cy="60" r="34" fill="#FFFFFF"></circle>
+        </symbol>
+      </defs>
+      <use href="#cld2" x="-40" y="30" width="300" height="125" opacity="0.07"></use>
+      <use href="#cld2" x="1100" y="250" width="340" height="142" opacity="0.07"></use>
+      <use href="#cld2" x="560" y="300" width="200" height="83" opacity="0.05"></use>
+      <use href="#cld2" x="900" y="20" width="180" height="75" opacity="0.06"></use>
+    </svg>
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:88px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:48px;position:relative">
+      <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
+        <h2 style="margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:44px;line-height:1.1;letter-spacing:-0.02em;font-weight:700;color:#FFFFFF;text-wrap:balance">Tell us what you want to build.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.6;color:#C9D6F0;max-width:520px">Send a few lines about your website or your cloud setup. We will reply with the next steps and a quote.</p>
+      </div>
+      <div style="flex:1 1 380px;min-width:0;box-sizing:border-box;background:#12204A;border:1px solid #24376B;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:24px">
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <span style="font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9FB4DE">Phone</span>
+          <span style="font-size:22px;font-weight:500;color:#7DD3FC;overflow-wrap:anywhere">[YOUR PHONE NUMBER]</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <span style="font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9FB4DE">Email</span>
+          <span style="font-size:22px;font-weight:500;color:#7DD3FC;overflow-wrap:anywhere">[YOUR EMAIL ADDRESS]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#070F24">
+    <div style="max-width:1200px;margin:0 auto;width:100%;box-sizing:border-box;padding:36px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:'Space Grotesk',system-ui,sans-serif;font-size:20px;font-weight:700;color:#FFFFFF">SG IT Services</span>
+        <span style="font-size:14px;color:#9FB4DE">Cloud services and website development</span>
+      </div>
+      <span style="font-size:14px;color:#9FB4DE">Baripada, Odisha · Noida, Uttar Pradesh · © 2026 SG IT Services</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
